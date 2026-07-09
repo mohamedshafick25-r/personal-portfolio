@@ -25,53 +25,67 @@
 
 <body>
 
-    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <!-- Header -->
 
-    <header>
+    <header class="site-header">
 
-        <h1>Mohamed Shafick</h1>
+        <div class="container">
 
-        <p>Personal Portfolio Website</p>
+            <h1>Mohamed Shafick</h1>
 
-        <nav aria-label="Main Navigation">
+            <p>Personal Portfolio Website</p>
 
-            <a href="index.html" aria-current="page">Home</a>
+            <nav aria-label="Main Navigation" class="navbar">
 
-            <a href="pages/about.html">About</a>
+                <a href="index.html">Home</a>
 
-            <a href="pages/projects.html">Projects</a>
+                <a href="pages/about.html">About</a>
 
-            <a href="pages/contact.html">Contact</a>
+                <a href="pages/projects.html">Projects</a>
 
-        </nav>
+                <a href="pages/contact.html">Contact</a>
+
+            </nav>
+
+        </div>
 
     </header>
 
-    <main id="main-content">
+    <!-- Main Content -->
 
-        <section class="hero" aria-labelledby="hero-heading">
+    <main class="container">
+
+        <!-- Hero Section -->
+
+        <section class="hero">
 
             <img src="images/profile.jpeg"
                  alt="Portrait of Mohamed Shafick"
                  class="profile-image">
 
-            <h2 id="hero-heading">Hello, I'm Mohamed Shafick</h2>
+            <div class="hero-content">
 
-            <p>
-                Welcome to my personal portfolio website. Here you can explore
-                my education, technical skills, certifications, projects,
-                and contact information.
-            </p>
+                <h2>Hello, I'm Mohamed Shafick</h2>
 
-            <a href="pages/contact.html" class="btn">
-                Contact Me
-            </a>
+                <p>
+                    Welcome to my personal portfolio website. Here you can explore
+                    my education, technical skills, certifications, projects,
+                    and contact information.
+                </p>
+
+                <a href="pages/contact.html" class="btn">
+                    Contact Me
+                </a>
+
+            </div>
 
         </section>
 
-        <section aria-labelledby="about-heading">
+        <!-- About -->
 
-            <h2 id="about-heading">About Me</h2>
+        <section class="card">
+
+            <h2>About Me</h2>
 
             <p>
 
@@ -89,11 +103,13 @@
 
         </section>
 
-        <section aria-labelledby="skills-heading">
+        <!-- Technical Skills -->
 
-            <h2 id="skills-heading">Technical Skills</h2>
+        <section class="card">
 
-            <ul>
+            <h2>Technical Skills</h2>
+
+            <ul class="skills-list">
 
                 <li>HTML5</li>
 
@@ -115,11 +131,13 @@
 
         </section>
 
-        <section aria-labelledby="highlights-heading">
+        <!-- Highlights -->
 
-            <h2 id="highlights-heading">Highlights</h2>
+        <section class="card">
 
-            <ul>
+            <h2>Highlights</h2>
+
+            <ul class="highlights-list">
 
                 <li>🎓 Final Year B.Tech Information Technology Student</li>
 
@@ -137,9 +155,11 @@
 
         </section>
 
-        <section aria-labelledby="explore-heading">
+        <!-- Quick Navigation -->
 
-            <h2 id="explore-heading">Explore My Portfolio</h2>
+        <section class="card">
+
+            <h2>Explore My Portfolio</h2>
 
             <p>
 
@@ -156,9 +176,15 @@
 
     </main>
 
-    <footer>
+    <!-- Footer -->
 
-        <p>&copy; 2026 Mohamed Shafick. All Rights Reserved.</p>
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>&copy; 2026 Mohamed Shafick. All Rights Reserved.</p>
+
+        </div>
 
     </footer>
 
